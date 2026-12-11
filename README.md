@@ -48,3 +48,20 @@ The Tableau packaged workbook (`.twbx`) is included in this repository.
 **Author:** Keerthi Ponna  
 **GitHub:** [ponnakeerthi](https://github.com/ponnakeerthi)  
 **Tableau Public:** [View Profile](https://public.tableau.com/app/profile/ponna.keerthi)
+
+## Dashboard Screenshots
+
+### 1. Catalogue Overview
+![Catalogue Overview](images/Amazon%20Prime%20Video%20–%20Catalogue%20Overview%20dashboard1.png)
+
+### 2. Content Portfolio
+![Content Portfolio](images/Amazon%20Prime%20Video%20–%20Content%20Portfoliodashboard2.png)
+
+### 3. Ratings & Popularity
+![Ratings and Popularity](images/Amazon%20Prime%20Video%20–%20Ratings%20%26%20Popularitydashboard3.png)
+
+### 4. Cast, Crew & Production Geography
+![Cast and Crew](images/Amazon%20Prime%20Video%20–%20Cast%2C%20Crew%20%26%20Production%20Geographydashboard4.png)
+
+### 5. Project Insights & Limitations
+![Project Insights](images/Project%20Insights%20%26%20Limitationsdashboard5.png)
